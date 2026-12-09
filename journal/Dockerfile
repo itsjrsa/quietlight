@@ -5,7 +5,7 @@ RUN npm ci --ignore-scripts
 COPY web ./web
 RUN npm run build
 
-FROM python:3.12-slim-bookworm@sha256:34386ef0cb081344d7ec1c103ba398e6e9f64e9ab3a1509accc92a4e24a07258
+FROM python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
 WORKDIR /app
 COPY server.py ./
 COPY static ./static
